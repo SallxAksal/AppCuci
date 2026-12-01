@@ -8,10 +8,7 @@ int main() {
     scanf("%s", nama);
 
     printf("Masukkan umur: ");
-    scanf("%d", &umur);
-
-    printf("Nama: %s\n", nama);
-    printf("Umur: %d tahun\n", umur);
+    scanf("%d", &umur)
 
     return 0;
 }
